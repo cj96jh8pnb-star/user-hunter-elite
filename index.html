@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090b12"><title>USER HUNTER ELITE</title>
+<style>
+:root{color-scheme:dark;--bg:#090b12;--panel:#121827;--panel2:#0d1320;--line:#29354a;--muted:#9aa8bd;--gold:#e8c477;--mint:#9bf3c8}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% -10%,#35405a 0,transparent 35%),radial-gradient(ellipse at 0% 60%,#1d2936 0,transparent 40%),var(--bg);color:#f6f7fb;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;min-height:100vh}
+main{max-width:900px;margin:auto;padding:24px 16px 55px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px}.brand{font-size:24px;font-weight:950;letter-spacing:1px}.brand b{color:var(--gold)}.elite{border:1px solid #816c40;color:var(--gold);border-radius:30px;padding:7px 12px;font-size:11px;letter-spacing:2px}
+.hero{padding:34px 0 22px}.eyebrow{color:var(--gold);font-size:12px;letter-spacing:2px;font-weight:800}.hero h1{font-size:clamp(34px,7vw,58px);line-height:1.12;margin:10px 0}.hero p{color:var(--muted);margin:0;line-height:1.8}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:16px 0}.stat,.panel{background:linear-gradient(145deg,#182235dd,#101522f5);border:1px solid var(--line);border-radius:18px}.stat{padding:14px}.stat small{color:var(--muted)}.stat strong{display:block;font-size:22px;margin-top:4px;color:var(--gold)}
+.panel{padding:19px;margin:14px 0;box-shadow:0 18px 50px #0003}.section-title{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:16px}.section-title h2{font-size:17px;margin:0}.pill{font-size:11px;color:var(--mint);border:1px solid #386451;padding:5px 9px;border-radius:30px}
+label{display:block;font-weight:750;font-size:13px;margin:0 0 8px}input,select{width:100%;background:#090f1a;color:#fff;border:1px solid #344159;border-radius:12px;padding:13px;font:inherit;outline:none}input:focus,select:focus{border-color:var(--gold)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.field{margin-bottom:14px}
+button{font:inherit;font-weight:800;cursor:pointer;border-radius:12px;padding:11px 14px;transition:.15s}button:active{transform:scale(.98)}.primary{width:100%;border:1px solid #f4d99b;background:linear-gradient(110deg,#f1d99d,#c79b4c);color:#17120a;padding:15px;font-size:16px}.soft{background:#202c40;border:1px solid #3b4a63;color:#fff}.tiny{padding:7px 9px;font-size:11px;background:#26334a;border:1px solid #3b4c67;color:#fff}.results{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.item{background:#0a111d;border:1px solid #29364b;border-radius:13px;padding:12px;display:flex;align-items:center;justify-content:space-between;gap:7px;min-width:0}.handle{font-weight:850;overflow-wrap:anywhere}.item-actions{display:flex;gap:5px;flex-shrink:0}.empty{color:var(--muted);text-align:center;padding:22px;grid-column:1/-1}.toolbar{display:flex;gap:8px;flex-wrap:wrap}.toolbar button{flex:1}.notice{font-size:12px;color:var(--muted);line-height:1.8;margin:12px 0 0}.foot{text-align:center;color:#748198;font-size:11px;margin-top:25px}.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#e8c477;color:#15110a;padding:10px 16px;border-radius:30px;font-weight:800;opacity:0;pointer-events:none;transition:.2s}.toast.show{opacity:1}
+.ad-slot{border:1px dashed #8a7448;background:linear-gradient(110deg,#1c202b,#171b24);border-radius:14px;padding:14px;text-align:center;color:#c6b78f}
+.ad-slot strong{display:block;color:var(--gold);margin-bottom:4px}
+.pro-card{border:1px solid #8a7448;background:linear-gradient(135deg,#292318,#171b25 65%);border-radius:16px;padding:16px}
+.pro-card ul{padding-right:20px;color:#d5d9e2;line-height:2;margin:10px 0}
+.pro-tag{display:inline-block;background:#e8c477;color:#17120a;border-radius:30px;padding:4px 9px;font-size:11px;font-weight:900}
+.pro-status{font-size:12px;color:var(--mint);margin-top:8px}
+@media(max-width:540px){.grid,.results{grid-template-columns:1fr}.stats{gap:7px}.stat{padding:11px}.stat strong{font-size:19px}.panel{padding:15px}.hero{padding-top:26px}}
+</style></head>
+<body><main>
+<header class="top"><div class="brand">USER <b>HUNTER</b></div><div class="elite">✦ ELITE EDITION</div></header>
+<section class="hero"><div class="eyebrow">YOUR NAME. YOUR IDENTITY.</div><h1>اصنع حضورك<br><span style="color:var(--gold)">باسم ما يتكرر.</span></h1><p>مختبر أنيق لتوليد أفكار يوزرات، اكتشاف تركيبات جديدة، وتنظيم قائمتك المفضلة.</p></section>
+<section class="stats"><div class="stat"><small>تم توليدها في هذه الجلسة</small><strong id="generatedCount">0</strong></div><div class="stat"><small>المحفوظة</small><strong id="favoriteCount">0</strong></div><div class="stat"><small>إصدار التطبيق</small><strong>ELITE 1.1</strong></div></section>
+<section class="panel">
+<div class="section-title"><h2>✦ مختبر اليوزرات</h2><span class="pill">CUSTOM GENERATOR</span></div>
+<div class="grid">
+<div class="field"><label for="platform">المنصة المستهدفة</label><select id="platform"><option>TikTok</option><option>Instagram</option><option>عام</option></select></div>
+<div class="field"><label for="length">طول اليوزر</label><select id="length"><option value="4">4 أحرف</option><option value="5" selected>5 أحرف</option><option value="6">6 أحرف</option><option value="7">7 أحرف</option><option value="8">8 أحرف</option><option value="10">10 أحرف</option></select></div>
+<div class="field"><label for="style">الستايل</label><select id="style"><option value="mixed">مزيج مميز</option><option value="letters">حروف فقط</option><option value="digits">حروف وأرقام</option><option value="soft">ناعم</option><option value="bold">قوي وجريء</option><option value="cyber">سايبر</option></select></div>
+<div class="field"><label for="keyword">كلمة أو أحرف مفضلة</label><input id="keyword" maxlength="12" placeholder="مثلاً: nova"></div>
+</div>
+<button class="primary" id="generate">✦ اكتشف يوزرات جديدة</button>
+<p class="notice">النتائج اقتراحات مبتكرة وليست تأكيداً لتوفر اليوزر. تأكد من توفر الاسم داخل المنصة الرسمية قبل استخدامه.</p>
+</section>
+<section class="panel"><div class="section-title"><h2>النتائج المقترحة</h2><span class="pill" id="resultLabel">12 اقتراحاً</span></div><div class="toolbar" style="margin-bottom:12px"><button class="soft" id="copyAll">نسخ الكل</button><button class="soft" id="regenerate">توليد مرة ثانية ↻</button></div><div id="results" class="results"><div class="empty">اضغط على زر التوليد لتبدأ رحلتك.</div></div></section>
+<section class="panel"><div class="section-title"><h2>♥ مجموعتك الخاصة</h2><span class="pill">FAVORITES</span></div><div id="favorites" class="results"><div class="empty">لم تحفظ أي يوزر بعد.</div></div><p class="notice">يتم حفظ المفضلة على هذا الجهاز فقط.</p></section>
+<section class="panel">
+<div class="section-title"><h2>✦ USER HUNTER PRO</h2><span class="pro-tag">PREMIUM</span></div>
+<div class="pro-card">
+<div style="font-size:22px;font-weight:900;color:var(--gold)">ارتقِ بتجربة الصيد</div>
+<ul>
+<li>دفعات اقتراحات أكبر وأدوات تخصيص إضافية.</li>
+<li>مجموعات مفضلة متعددة.</li>
+<li>تجربة خالية من الإعلانات بعد تفعيل الاشتراك.</li>
+</ul>
+<button class="primary" id="proButton">استكشف عضوية PRO</button>
+<div class="pro-status" id="proStatus">وضع المعاينة: الاشتراك والدفع غير مفعّلين بعد.</div>
+<p class="notice">هذا زر تعريفي فقط؛ لا يتم تحصيل أي مبلغ. يلزم ربط نظام دفع معتمد، وإدارة اشتراكات وسياسة استرداد قبل بيع العضوية.</p>
+</div>
+</section>
+<section class="panel" id="adPanel">
+<div class="section-title"><h2>مساحة إعلانية</h2><span class="pill">SPONSORED</span></div>
+<div class="ad-slot"><strong>مساحة مخصصة للإعلان</strong>ستظهر الإعلانات هنا بعد اعتماد وربط شبكة إعلانية مناسبة.</div>
+<p class="notice">لا توجد إعلانات فعلية أو أرباح مفعّلة في هذه النسخة. لا تضع إعلانات تجريبية على أنها إعلانات مدفوعة.</p>
+</section>
+<footer class="foot">USER HUNTER ELITE · أداة اقتراح أسماء مستقلة وليست تابعة للمنصات المذكورة.</footer>
+</main><div id="toast" class="toast">تم النسخ</div>
+<script>
+const $=id=>document.getElementById(id), pools={soft:'aeioulmnrv',bold:'kxzrvtqj',cyber:'xzvkyqnr',letters:'abcdefghijklmnopqrstuvwxyz',mixed:'abcdefghijklmnopqrstuvwxyz0123456789',digits:'abcdefghijklmnopqrstuvwxyz0123456789'};
+let current=[],generated=0,favorites=[];try{favorites=JSON.parse(localStorage.getItem('uhe-favs')||'[]')}catch(e){}
+function toast(msg){$('toast').textContent=msg;$('toast').classList.add('show');setTimeout(()=>$('toast').classList.remove('show'),1500)}
+function randomName(n,style,word){let pool=pools[style]||pools.mixed,base=(word||'').toLowerCase().replace(/[^a-z0-9]/g,'').slice(0,n),s=base;while(s.length<n)s+=pool[Math.floor(Math.random()*pool.length)];if(!word&&n>4&&Math.random()<.3)s=s.slice(0,-1)+Math.floor(Math.random()*10);return s}
+function copy(text){if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(text).then(()=>toast('تم النسخ بنجاح')).catch(()=>toast('تعذر النسخ في هذا المتصفح'));else toast('افتح الصفحة عبر اتصال آمن لميزة النسخ')}
+function render(list,target,isFav=false){const el=$(target);el.innerHTML='';if(!list.length){el.innerHTML='<div class="empty">لا توجد أسماء هنا حالياً.</div>';return}list.forEach(name=>{let row=document.createElement('div');row.className='item';let txt=document.createElement('span');txt.className='handle';txt.textContent='@'+name;let acts=document.createElement('div');acts.className='item-actions';let cp=document.createElement('button');cp.className='tiny';cp.textContent='نسخ';cp.onclick=()=>copy('@'+name);let fav=document.createElement('button');fav.className='tiny';fav.textContent=isFav?'حذف':'♥';fav.onclick=()=>{favorites=isFav?favorites.filter(x=>x!==name):[...new Set([...favorites,name])];save()};acts.append(cp,fav);row.append(txt,acts);el.append(row)})}
+function save(){try{localStorage.setItem('uhe-favs',JSON.stringify(favorites))}catch(e){}render(favorites,'favorites',true);$('favoriteCount').textContent=favorites.length}
+function generate(){let n=+$('length').value,style=$('style').value,word=$('keyword').value.trim();current=[...new Set(Array.from({length:12},()=>randomName(n,style,word)))];while(current.length<12)current.push(randomName(n,style,word));generated+=current.length;$('generatedCount').textContent=generated;render(current,'results');$('resultLabel').textContent=current.length+' اقتراحاً'}
+$('generate').onclick=generate;$('regenerate').onclick=generate;$('copyAll').onclick=()=>current.length&&copy(current.map(x=>'@'+x).join('\n'));save();
+</script></body></html>
